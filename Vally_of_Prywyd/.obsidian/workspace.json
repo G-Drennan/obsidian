@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Quests/The bunker of the last stand - S5&6.md",
+                "file": "Campaign Frame/Factions/Te Ashen Raven - The Last Mage.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "The bunker of the last stand - S5&6"
+              "title": "Te Ashen Raven - The Last Mage"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Quests/Draft Session 5 & 6.md",
+                "file": "Quests/The bunker of the last stand - S5&6.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Draft Session 5 & 6"
+              "title": "The bunker of the last stand - S5&6"
             }
           },
           {
@@ -49,7 +49,8 @@
               "title": "Aethelgard - The lost Realm"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -213,13 +214,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "f1f692789e821104",
+  "active": "f51935242ac2c0c1",
   "lastOpenFiles": [
+    "Quests/Draft Session 5 & 6.md",
+    "Campaign Frame/Factions/Te Ashen Raven - The Last Mage.md",
+    "Quests/The bunker of the last stand - S5&6.md",
     "Campaign Frame/Aethelgard - The lost Realm.md",
     "Campaign Frame/Creatures/Dragons.md",
-    "Quests/The bunker of the last stand - S5&6.md",
     "Quests/ideas/Pesudo Dungeon Politics.md",
-    "Quests/Draft Session 5 & 6.md",
     "Campaign Frame/Ancestry/Drakona.md",
     "Players/Vesper.md",
     "Players/Table.md",

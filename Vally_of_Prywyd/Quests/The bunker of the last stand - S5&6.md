@@ -13,47 +13,56 @@ Due to the bunker being closed for so long the inside are well maintained, but t
 - The seekers have set up a camp and are deterring away travellers with no business near the bunker ruins.
 - A group of minors are packing up the lasts of their supplies and tools with the help of the seekers. The foreman of the minors is handing over the lodgings begrudgingly to the seekers, "The empire gave you the right to reclaim this land only temporally,  when the allocated time is up I'm sure lord Hardwyn would want to challenge the claim sighting the wealth this lands minerals could bring to the empire. Its not very often you find a bronze vein this far south."
 
-
+## Notes
+- Cora saw Something in the dark mist full of monsters.
+- 3
+- 
 ## Key figures
 ### [[Prywrd's Custodians - Keepers & Seekers |Custodians]] 
 **Reward** 4 bags of gold each from the Seekers for rescuing the scholars. A letter that will allow the PC into the heavy guarded [[The Ruins of Aethelguard|Ruins of Aethelguard]], Deep in the mountains to the north. 
 -  **Angus:** Old beard, 1 eye giant. Seeker. Studies people and artefacts. Curious with questions. 
 - **Nianca:** Keeper who studies wards. Pen pal of Angus, he keeps his life private. 
-- **Fenwyd:** A young human scout seeker leading the band of seekers who protect this ruin. 
+- **Fenwyd:** A young Human scout seeker leading the band of seekers who protect this ruin. 
+	- is a spy for Soarcrest, they are keeping an eye on the major discoveries for her in case a new advantage is found to aid against the empire. 
 
 ### Adventures
 Work for  [[Lord Sorel of D’Que]] looking for the scholar
 - **Mari:** A Strong Tall empire woman with fine but muscular features and dark hair. A large claymore sheaved behind her  back. 
-- **Zrik:** A Tall man in animal hides, an elaborate headress make of animals rest on his head framing goat like horns.
-- **Feist:** A Small Drakona wearing only pants wields two hand axes restlessly. 
-- **Ur'wyd:** A halfoot in a dark cloak, a smirk across their face as they sizes up the keepers clearly plotting if the conversation goes south.
-- **Vinard:**  A short human woman who wears a metal mask, she walks with a limp and wears a cloak that has one sleeve longer than the other. 
-	**Loot**
-	- 16 handfuls of gold from the adventures as well as a collection of treasure equal to one chest of gold. 
+- ~~**Zrik:** A Tall man in animal hides, an elaborate headress make of animals rest on his head framing goat like horns.
 	- Splintershaft Bow
-	- 4 health potions
+- **Feist:** A Small Drakona wearing only pants wields two hand axes restlessly. 
+- ~~**Ur'wyd:** A halfoot in a dark cloak, a smirk across their face as they sizes up the keepers clearly plotting if the conversation goes south.
+	- 1 hp
+- **Vinard:**  A short human woman who wears a metal mask, she walks with a limp and wears a cloak that has one sleeve longer than the other. 
+	- Forcible summon spirit 
+		**Loot**
+		- 16 handfuls of gold from the adventures as well as a collection of treasure equal to one chest of gold. 
+		- 4 health potions
 
-- **Scholar - Pleason Lelone** [[Lord Sorel of D’Que]] when he found about about the newly discovered ruin sent the scholar to find out if the sealed bunker contained unique creatures. He wanted to send one person on this task to ensure the site was worth sending adventures too, but after the scholar disappeared he accepted he would have to absorb the cost. 
+- **Scholar - Pleason Lelone** Hafling, [[Lord Sorel of D’Que]] when he found about about the newly discovered ruin sent the scholar to find out if the sealed bunker contained unique creatures. He wanted to send one person on this task to ensure the site was worth sending adventures too, but after the scholar disappeared he accepted he would have to absorb the cost. 
 	- Fine scholar garb of the empire,  but it has been torn in places and dirty but the time the scholar has spent in the bunker.  
 	- Carries a vial of darksmoke, potion of stamina, a torn journal.  
 ### Deep Dweller
-- **Minions** - Merfolk
+- **Minions** - Merfolk, gremlings
 - Is protecting the dragon that's stuck here to maintain the leylines in the area. 
+- Gremlings collect treasure from the dungeon and bring it to the dragons horde. 
 
 ### Chain Lords Avatar
 - **Minions** - Fiends
 - His is only a fraction of the chain lords power. He is trying to weaken the leylines by killing the dragon here.
 ## Dungeon overview
+- Stress can't be cleared in a dungeon by resting.
+	Make sure to gain D4 fear every rest they take in danger 
 - Litter pages from the **Scholar**'s note book on creatures in the dungeon. 
 	- Mimics
-	- creatures in the cave
+	- A large but frail lizard like form, surrounded by ice. No way it could be a dragon, the empire has hunted the majority of them in this valley to extinction. 
 	- Strange sounds coming from a room with steam emanating from it
 	- A rolling dark fog with inhuman faces in it and the sound of chains, I hid in an alcove hopping they didn't see me. Even if they were heading outside I would not risk to follow. 
-	- Little gremlins that run around collecting random objects, they woke me up this ~~morning... noon... evening?~~ Time has lost all meaning... They stole my spear pens, now I only have the one I am writing with, at least its my favourite. 
+	- Little gremlins that run around collecting random objects, they woke me up this ~~morning... noon... evening?~~ Time has lost all meaning... They stole my spare pens, now I only have the one I am writing with, at least its my favourite. 
 - Litter pages from **Nianca** the ward expert
-	- "Room B9 - filled with heat from an open lava source. The wards in this room no longer work it seems. their shape fits into the wards used for heating food found in room A12. It appears they might have been used to cool the room."
-	- "Room B14 - The plants in this room have cleared died having not been tendered to for years yet they haven't rotted. This is why the keepers work to re-learn the art of the wards. the ability to keep food for longer would aid sea farers and those who live in remote places."
-	- "Room A12 - A kitchen, wards on benches with char markings indicate they were used for heating. These wooden boxes in the pantry have wards on them but the degradation of the wood over time broke their connection to the Aetherial realm"
+	- Room B9 - filled with heat from an open lava source. The wards in this room no longer work it seems. their shape fits into the wards used for heating food found in room A12. It appears they might have been used to cool the room.
+	- Room B14 - The plants in this room have cleared died having not been tendered to for years yet they haven't rotted. This is why the keepers work to re-learn the art of the wards. the ability to keep food for longer would aid sea farers and those who live in remote places.
+	- Room A12 - A kitchen, wards on benches with char markings indicate they were used for heating. These wooden boxes in the pantry have wards on them but the degradation of the wood over time broke their connection to the Aetherial realm
 	- Working wards have bronze in them. Bronze is required to make wards work!  But not any bronze, using normal forged bronze wont work, only the mined bronze from the peculiar veins found in the mountains bordering the valley. When this bronze is held to the ward it activates the innate magics of it. Some of the lamps in this space have switches that push bronze in and out of the wards activating the light. Amazing we found such preserved artefacts. 
 	  This maybe similar to an observation in the early days of Aux manufacturing when standard bronze used to make Auxiliary would not enable magic to be infused into it. Some of the wards seem to no longer hold magic, perhaps these were made using standard bronze, this hypothesis needs to be tested, I have collected a sample for now - pouch LM3. If these were made using standard bronze it would redefine how we understand the fall of the aethelguard civilization.  
 ### Entry
@@ -81,16 +90,23 @@ Near the entry hall from the surface is the barrics, they are haphazard with emp
 
 **Links** - Above ground Entrance, Facilites; Storage room -near the forge, zoo, and alchemy lab-  and Ballroom, Lift shaft, Lower floor; Lounge. 
 
+
+**Encounter**  Wimpering can be heard from down a small crevasse in the case wall, ice surrounds the entrance. A Custodian is at the end that asks the players to kill the dragon. 
+- Is surrounded by dead Custodian's and claims the dragon did it.
+- Is a fiend that is lying about its appearance. 
+- Will say that another party with Nianca and Angus went further in to the dungeon.
+
 **Encounter** Merfolk fighting fiends, help the fiends the merfolk will guide the party to the deep dweller. 
 
 Have monster before they reach the Lower floor. Large icy cavern, lake at its centre
-- **Weaken ice [[Dragons]]** - malnutrition, no horde to focus its magics, it has been hibernating an living off burrowing creatures it lures in with its magic. 
+- **Weaken ice [[Dragons]]** - malnutrition, a tiny horde to focus its magics, it has been hibernating an living off burrowing creatures it lures in with its magic. 
 	- Wards are carved into the dragons body to prevent it from using its magic to its full power. The magic anchors dragon are fix leylines, used by the [[The Ruins of Aethelguard|Aetherlians]] to keep the chain lord prisioned in the Aetherial realm. 
 	- Living in a cave for so long crippled its wings strength.
 	- The dragon has a black wound on its side that some merfolk are trying to heal with medicinal herbs found in the dungeon. 
 	- Bronze horns
 	- Speaks using magic
-- **Deep dweller** seeped into the space over time due to the aetherial realm connection growing stronger. Use WE when it speaks, has a ornate silver collar around where its neck should be. 
+	- Dragons horde is stones with wards on them, these were once illusionary coins and gems. Too keep the dragon docial and depowered the magisters gave it a fake horde.
+- **Deep dweller** seeped into the space over time due to the aetherial realm connection sgrowing stronger. Use WE when it speaks, has a ornate silver collar around where its neck should be. 
 	- It has driven the dragon mad, The dragon has iced over the lake he deep dweller is in to protect it. 
 		- It has been using its abilities to keep the dragon feed, knowing the importance of it remaining to keep the chained lord locked down.
 		- The empire has been killing dragons to make their Auxiliary. inadvertently helping free the chain lord.
@@ -117,6 +133,7 @@ Have monster before they reach the Lower floor. Large icy cavern, lake at its ce
 5. **Apartments - Long stay rooms** - about 36 decadent rooms -kitted out with kitchens, parlours, bed chambers, stylised room reminiscent to the outside world- each with their own unique doors. 
 	- Each room has a hidden panic room with a metal coating over iron wood. These heavy doors failed when the magic was cut off by the ashen raven.
 		- Scholar trapped here.
+	- **Gremlins** - random junk put in loot, make them cute and playing with a torn leather bound journal making paper hats. 
 	- **Trapped scholar** - inside a lords panic room, trying to keep as far as possible from the skeleton that remains there. 
 		-  A recording **crystal** of a mage from the mage class before the rebellious started, commenting on the impact and growth of the movement, annoyed that the people easily forget that the mage class is the reason for their current lifestyle. Audio is corrupted in places.
 			- The skeleton wears Tier 2 mage robes.
@@ -124,10 +141,11 @@ Have monster before they reach the Lower floor. Large icy cavern, lake at its ce
 	- **Shimmering silver door** - seemingly made out of shinning treads, the slight gust of air causes them to emanate a melody.
 		- There is no clear door handle.
 		-  A magic item here - a flute with wards- that can help locate missing items, even when they are apart. Works by call and response when the person thinks of the object. The better the performance the quicker the item is located. 
+	- **Marcho Door** Arms reach out
 	- **Cursed Mirror**
 		- PCs come into a space random assortment of furniture bunched near the door.
 		- On the wall near the entrance is a mirror with a delayed reflection.
-			- Soon their reflection is attacked by demons
+			- Soon their reflection is attacked by demons 
 		- Approach the mirror they find they can cross it.
 			- 3 are replaced by a demon shapeshifter. Pass out the stats to players for the shapeshifter., - they can spend your fear to make moves. DC 16. TH 15/25 
 	- **A wooden door carved into a rose bush** - No obvious door handle but an inscription hidden nearby reads - "The Magister boasts of what flows from ancient veins. Villein bear the same but it does not let them rein. Roses thirst for it. Thorns draw it freely. To pass into Krasa domain, do not name it." 
@@ -135,6 +153,12 @@ Have monster before they reach the Lower floor. Large icy cavern, lake at its ce
 			-**Loot** - Improved brass knuckles. A robe with wards on it that cast illusions, bronze inlay connects the wards. Moving paintings - gif like. 
 		- This room has a crystal with a recording from a woman who was the mistress of a magister. 
 			- "Back home there are rumblings of this Ashen Raven figure... my family is worried about me and my proximity to Magister Rassvet Hel'andis. But she brought me to this lovely bunker... any revolution of the Ashen raven surly wont reach us here. We have been making the most beautiful music together, her fingers move as if her ancestors guide them." 
+		- **Hidden room** Chain swing, array of leathers and whips. This was suppose to be a panic room but has been turn into a BDSM room.
+		- **Ornate mirror** - made using similar techniques to the Aethelian Mirrors but lacks the transport property, its magic is anchored in the physical realm Transforming the users appearance to fix a flaw they see, DC 14 presence. If there are two people in the mirror their perception of each other can change the other appearance. The mirror can be used to revert changes. 
+			- SH - user can change one aspect of their appearance They find a flaw in.
+			- SF - user can change one aspect of their appearance They find a flaw in. Bu gains an unexpected change.
+			- FH - The flaw is over corrected.
+			- FF - Unexpected change. 
 6. **Zoo** - Empty cages, some have skeletons others don't, use to hint at the monster in the cave of other wandering monsters. Door to the space are broken as well, parts of it has iced over. 
 7. **Labs - Alchemy room** - Poison [[Oozes|Ooze]] with random potion effects for its attacks in a cabinet for potions.
 	- Potion effect last until washed off. Gained when they roll with fear. 

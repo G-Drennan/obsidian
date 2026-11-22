@@ -1,4 +1,4 @@
-The metal curse cast by [[The Last Mage]] was originally designed by the lith but he never got a chance to use it. After it's use the bonds on his physical prison weakened the only thing preventing him from returning was the broken connection between his spirit and body, without his body he can not cast magic. 
+The metal curse cast by [[Te Ashen Raven - The Last Mage]] was originally designed by the lith but he never got a chance to use it. After it's use the bonds on his physical prison weakened the only thing preventing him from returning was the broken connection between his spirit and body, without his body he can not cast magic. 
 
 The lich soul is sealed in the [[Aethelgard - The lost Realm|Aethel]] Realm, he defeated the mage class that fled into it and corrupted their most powerful mages. He now wants to claim back his body once he is free of the [[Aethelgard - The lost Realm|Aethel]] Realm.
 
