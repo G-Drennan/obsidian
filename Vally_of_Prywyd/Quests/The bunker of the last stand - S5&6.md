@@ -177,19 +177,21 @@ Have monster before they reach the Lower floor. Large icy cavern, lake at its ce
 
 ### Formal Entry Hall
 **Impulses** Big empty spaces, boss battle. 
+- **Lift shaft** - pitch black, filled with shattered mirrors and skeletons, many demons here. 
 - **The Main hall** - Two large bronze statues adorned in countless wards, their eyes glow as the PC approch.
-- **Parlour** - nice chairs, small book shelves and coffe tables, private rooms some with meeting spaces others with beds. 
-- **Library** - tall bookshelves, books with wards.
+
+- **Parlour** - nice chairs, small book shelves and coffe tables, private rooms some with meeting spaces others with beds.
+
+- **Library** - tall bookshelves, books with wards. Leather bound hand written books
+
 - **Vault** - puzzles and treasure. 
-- **Mirror room** Deepest room is full of mirrors, this is where Angus is. He and his college an expert on wards has been controlled by a demon now ruler of the dungeon.
+
+- **Mirror room** Deepest room is full of shattered mirrors, this is where Angus is. He and his college an expert on wards has been controlled by a demon now ruler of the dungeon.
+	- Have the boss monologue about the amount of emotional energy in the space, even after 100 years it hasn't dissipated. 
 	- Other colleges are held prisoner. 
-	- An item the monster has controls the allies, taking it away or destroying it will free them.
+	- An item the monster has controls the allies, taking it away or destroying it will free them. A sceptre with dark tendrils emanating from it.
 	- When the PC arrive have it be a cult ritual, when it is complete the seekers will be under the chain lord influence, his to transform as he pleases. 
 		- Each 6 spotlights have a seeker turn into a demon the one 'summoned' in the cult ritual event. 
-		- Each short rest reduces the size fo the ritual clk, from ~~d12~~, **d10**, d8, d6, d4.
+		- Each short rest reduces the size of the ritual clk, from ~~d12~~, **d10**, d8, d6, d4.
 			- This clk ticks every time the players roll with fear during the final battle.
-- Add in an enrioment/lair actions: Aetherial Nexus point. 
-- A metal Bracelet, Heavy, covered in twin interlocked complex wards, the bracelet decreases the weight of the holder and stores it in the bracelet and the weight can be released back to the user at will. The bracelet is currently empty. 
-	- The bracelet has been corrupted  by lich, 1 in 10 chance of Physically changing the character to reduce or increase their weight. 
-	- In possession of the ward scholar Nianca, they can cast enlarge/reduce 1 per day with it. 
-		- increased dmg by 1d6 or decreases dmg by 1d6
+

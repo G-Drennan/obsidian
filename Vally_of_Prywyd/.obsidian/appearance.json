@@ -1,4 +1,5 @@
 {
   "theme": "obsidian",
-  "cssTheme": "Cybertron 3"
+  "cssTheme": "Cybertron 3",
+  "showRibbon": true
 }
