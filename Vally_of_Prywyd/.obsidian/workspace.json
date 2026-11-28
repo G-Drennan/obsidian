@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Players/Cora.md",
+                "file": "Quests/The bunker of the last stand - S5&6.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cora"
+              "title": "The bunker of the last stand - S5&6"
             }
           },
           {
@@ -49,7 +49,8 @@
               "title": "Aethelgard - The lost Realm"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -213,17 +214,18 @@
       "bases:Create new base": false
     }
   },
-  "active": "f1f692789e821104",
+  "active": "f51935242ac2c0c1",
   "lastOpenFiles": [
-    "Players/Cora.md",
+    "Players/Vesper.md",
+    "Campaign Frame/NPCs/Lord Sorel of D’Que.md",
     "Quests/The bunker of the last stand - S5&6.md",
+    "Players/Cora.md",
+    "Campaign Frame/Factions/Te Ashen Raven - The Last Mage.md",
     "Campaign Frame/Aethelgard - The lost Realm.md",
     "Quests/Draft Session 5 & 6.md",
-    "Campaign Frame/Factions/Te Ashen Raven - The Last Mage.md",
     "Campaign Frame/Creatures/Dragons.md",
     "Quests/ideas/Pesudo Dungeon Politics.md",
     "Campaign Frame/Ancestry/Drakona.md",
-    "Players/Vesper.md",
     "Players/Table.md",
     "Players/Shaza.md",
     "Players/Sesson 0 29_2026.md",

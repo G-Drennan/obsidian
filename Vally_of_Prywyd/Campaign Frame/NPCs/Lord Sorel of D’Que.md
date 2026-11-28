@@ -1,0 +1,2 @@
+- wants spirits for wooer and control as war weapon ect. 
+- Corpse bee servants. 

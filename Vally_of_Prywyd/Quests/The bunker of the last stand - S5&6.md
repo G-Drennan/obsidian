@@ -1,3 +1,5 @@
+## Notes
+- Anamita and Orna face two of the adventures in the way out of the dungeon. Will meet back at the foyer. 
 ## Background
 The last time this dungeon was designed as a bunker/refuge in case of the lich returning. In actuality the mage class held the knowledge of its existence secret and intended it to be a place for them alone to use in case of an cataclysmic event. 
 
@@ -130,6 +132,7 @@ Have monster before they reach the Lower floor. Large icy cavern, lake at its ce
 	- Another Plans to build towers for newly elevated mages along the leylines. One of the leylines crosses over where [[Yindr]] is, this is a grassland area with no mountains. Another leyline crosses over the current location, its geography is similar to now.
 4. **Ball room:** music forced dancing ect, rotten instruments that attack and play disordant music. If the ward on them is found with a DC 14 check they can be disabled easily with a targeted attack - cost hope deals extra dmg. There is a chandler to hang from.  
 	- cave in on the side opposite the stage. 
+	- 1/6, 2/6,
 5. **Apartments - Long stay rooms** - about 36 decadent rooms -kitted out with kitchens, parlours, bed chambers, stylised room reminiscent to the outside world- each with their own unique doors. 
 	- Each room has a hidden panic room with a metal coating over iron wood. These heavy doors failed when the magic was cut off by the ashen raven.
 		- Scholar trapped here.
