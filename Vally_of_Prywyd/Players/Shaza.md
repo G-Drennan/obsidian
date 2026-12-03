@@ -1,7 +1,5 @@
 - Bronze Chain
-	- Extra uses clk 12: X
-
-- Magic Bronze chain - spend a stress 1/day to gain adv on spell check. Clk 6
+	- Corruption clk, on a fail with fear: 1/4 
 	- When clk ticks down cause a mutation/taint from [[The Lich - The chain lord.]]. 
 
 

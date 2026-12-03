@@ -6,6 +6,7 @@ Did liches originate from the [[Aethelgard - The lost Realm|Aethel]] Realm What 
 
 Since the Lich from the valley wasn't around when the curse started his connection to the [[Aethelgard - The lost Realm|Aethel]] Realm wasn't disrupted. And his control over magic and his connection to the [[Aethelgard - The lost Realm|Aethel]] Realm are stronger than the curse.
 
+- His magic powers the connection and control of the atheral mirrors.
 ## Minions
 - **Powerful mages** from the ancient mage class now **corrupted** by his will, he acknowledges their **hubris** and power which they didn't gain themselves unlike their ancestors that imprisoned him. He takes great delight in **torturing** them for their ancestors transgressions.  
 - **Monsters** what seep out of the magic real as a expression of his magic and influence. 

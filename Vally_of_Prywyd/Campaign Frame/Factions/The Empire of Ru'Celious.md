@@ -7,7 +7,12 @@ The empire values invention over magic. They consider mages dangerous and impure
 	- Perhaps they had their own lich that ruled over their kingdom who was overthrown when magics weakness to metal was created. 
 		- 
 ## Problems
-- The [[Auxiliary]] revolution is preventing the continuation of the rail road into the tundra kingdom, this deal was made after a trade agreement was signed by the tundra royalty
+- The [[Auxiliary]] revolution is preventing the continuation of the rail road into the tundra kingdom, this deal was made after a trade agreement was signed by the tundra royalty.
+	- Aux outside the empire are going missing. This is a combination of the empires doing and the black market trade of dragon parts. 
+- The empire is also gearing up to take on the Drakona after a trade deal from dragon corpses was refused, armies march for the port. They seek to replace the current Aux work force.
+	- This conflict is an opportunity for the wardens of the valley to start their revolution 
+	- The golden serpent is dealing in a black market trade of ‘dragon’ parts to the empire. He has left his den for this purpose, to collect a delivery from his homeland
+		- He collects additional dragon parts from kidnapped Aux. 
 
 ## Technology
 - A tool to carve stone is made of similar material to Aux and powered by the same source derived from [[Dragons]] horns. 

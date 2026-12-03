@@ -12,12 +12,18 @@ Due to the bunker being closed for so long the inside are well maintained, but t
 
 ## Below the dungeon - Mountain base camp.
 - The seekers have set up a camp and are deterring away travellers with no business near the bunker ruins.
-- A group of minors are packing up the lasts of their supplies and tools with the help of the seekers. The foreman of the minors is handing over the lodgings begrudgingly to the seekers, "The empire gave you the right to reclaim this land only temporally,  when the allocated time is up I'm sure lord Hardwyn would want to challenge the claim sighting the wealth this lands minerals could bring to the empire. Its not very often you find a bronze vein this far south."
+- A group of minors are packing up the lasts of their supplies and tools with the help of the seekers. The foreman of the minors is handing over the lodgings begrudgingly to the seekers, "The empire gave you the right to reclaim this land only temporally,  when the allocated time is up I'm sure lord Hardwyn would want to challenge the claim sighting the wealth this lands minerals could bring to the empire. Its not very often you find a bronze vein this far south." 
 
 ## Notes
 - Cora saw Something in the dark mist full of monsters.
 - Anamita and Orna face two of the adventures in the way out of the dungeon. Will meet back at the foyer. 
-- Music is involved in worship. 
+- Music is involved in worship in the empire - this was outlawed during the rein of the sun lord 1000 years ago.  
+- 2 fear. 
+- Hope: they run into the rival adventures after taking scholar out of dungeon 
+	Fear: run into them when escorting the scholar out.
+	The fighter will ask why they were attacked before, they do not want to fight again.
+	The barbarian will be gunning for a fight. 
+	They are carrying two injured, and are coming from the direction of the barracks
 ## Key figures
 ### [[Prywrd's Custodians - Keepers & Seekers |Custodians]] 
 **Reward** 4 bags of gold each from the Seekers for rescuing the scholars. A letter that will allow the PC into the heavy guarded [[The Ruins of Aethelguard|Ruins of Aethelguard]], Deep in the mountains to the north. 
@@ -107,7 +113,7 @@ Have monster before they reach the Lower floor. Large icy cavern, lake at its ce
 	- Bronze horns
 	- Speaks using magic
 	- Dragons horde is stones with wards on them, these were once illusionary coins and gems. Too keep the dragon docial and depowered the magisters gave it a fake horde.
-- **Deep dweller** seeped into the space over time due to the aetherial realm connection sgrowing stronger. Use WE when it speaks, has a ornate silver collar around where its neck should be. 
+- **Deep dweller** seeped into the space over time due to the aetherial realm connection growing stronger. Use WE when it speaks, has a ornate silver collar around where its neck should be. 
 	- It has driven the dragon mad, The dragon has iced over the lake he deep dweller is in to protect it. 
 		- It has been using its abilities to keep the dragon feed, knowing the importance of it remaining to keep the chained lord locked down.
 		- The empire has been killing dragons to make their Auxiliary. inadvertently helping free the chain lord.
@@ -127,6 +133,7 @@ Have monster before they reach the Lower floor. Large icy cavern, lake at its ce
 2. **Forge** - The wards that once kept this place cool in room with lava flow no longer work, in some rooms they do. 
 	- 3 Forge pits - 2 with lava, one with molten mirror similar to liquid Mercury with an odourless smell that leaves a metallic taste in the mouth. 
 	- Spend **Fear** - Unintentional larva trap
+	- Room is full of lava. Door is blocking lava escape. 
 3. **Map room** - old trading charts, 
 	- One detailing a route to an island noted as home to reclusive people who live underground.
 	- Another Plans to build towers for newly elevated mages along the leylines. One of the leylines crosses over where [[Yindr]] is, this is a grassland area with no mountains. Another leyline crosses over the current location, its geography is similar to now.
@@ -164,17 +171,18 @@ Have monster before they reach the Lower floor. Large icy cavern, lake at its ce
 6. **Zoo** - Empty cages, some have skeletons others don't, use to hint at the monster in the cave of other wandering monsters. Door to the space are broken as well, parts of it has iced over. 
 7. **Labs - Alchemy room** - Poison [[Oozes|Ooze]] with random potion effects for its attacks in a cabinet for potions.
 	- Potion effect last until washed off. Gained when they roll with fear. 
-		- Antigravity, disadvantage to atk.
-		- Part of body turns to random material but is still usable, or PC gains an animal feature
-		- Skin hardens +1 to armour slot
-		- The target’s body becomes unusually brittle, causing the target to be vulnerable
-		- PC voice is replaced with that on an animal, or An object pours out of the PC's mouth when they try to speak
-		- The PC is highly suggestible
-		- The PC speaks opposite of their intention
-		- A part of the PCs body falls off harmlessly but is still usable.
-		- Additional eyes over the PC's body +1 to Instict
-		- PC gains an irrational disgust for a common object
-		- PC glows, drawing in near by light.
+		1. Antigravity, disadvantage to atk.
+		2. Part of body turns to random material but is still usable, or PC gains an animal feature
+		3. Skin hardens +1 to armour slot
+		4. The target’s body becomes unusually brittle, causing the target to be vulnerable
+		5. PC voice is replaced with that on an animal, or An object pours out of the PC's mouth when they try to speak
+		6. The PC is highly suggestible
+		7. The PC speaks opposite of their intention
+		8. A part of the PCs body falls off harmlessly but is still usable.
+		9. Additional eyes over the PC's body +1 to Instinct
+		10. PC gains an irrational disgust/obsession for a common object
+		11. PC glows, drawing in near by light. 
+		12. PC changes height by d20-d20 ft 
 	- Zephyr's jar - a jar with a ward that captures storms, currently contains a sun shower. 
 
 ### Formal Entry Hall
