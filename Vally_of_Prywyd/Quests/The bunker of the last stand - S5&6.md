@@ -199,7 +199,9 @@ Have monster before they reach the Lower floor. Large icy cavern, lake at its ce
 - **Mirror room** Deepest room is full of shattered mirrors, this is where Angus is. He and his college an expert on wards has been controlled by a demon now ruler of the dungeon.
 	- Have the boss monologue about the amount of emotional energy in the space, even after 100 years it hasn't dissipated. 
 	- Other colleges are held prisoner. 
-	- An item the monster has controls the allies, taking it away or destroying it will free them. A sceptre with dark tendrils emanating from it.
+	- An item the monster has controls the allies, taking it away or destroying it will free them. 
+		- A sceptre with dark tendrils emanating from it.
+		- 
 	- When the PC arrive have it be a cult ritual, when it is complete the seekers will be under the chain lord influence, his to transform as he pleases. 
 		- Each 6 spotlights have a seeker turn into a demon the one 'summoned' in the cult ritual event. 
 		- Each short rest reduces the size of the ritual clk, from ~~d12~~, **d10**, d8, d6, d4.
