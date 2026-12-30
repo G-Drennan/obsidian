@@ -1,0 +1,17 @@
+- (THE HERMETIC ORDER)  Occult worshippers of the chain lord. They seek to gain power from him once again.  
+	- They seek to find the old scriptures from before the ancestors chained away their lord. 
+	- They often find information by seeking vision of the past from the Aetheal realm. 
+		- A past event that unleashed demons from the aetheral realm forced the magistrates to band the practice. The raven house was exiled for this event.
+		- Now its considered a method that allows the chain lord to influence those who use it. 
+			- They are often warped by their deep travels into the Aethel realm. 
+	- They pose as arcane researches, some consider them mad scientist. 
+- (THE INQUISITION/KARIAN LOYALISTS) A order of Scholars -  know as The Aethrealguard - that maintain the knowledge passed on by the ancestors.
+	- They seek to maintain tradition and slow the invention of technology that utilises the Aetheal realm.
+		- Recently the invention of Gate mirrors that use the Aetheral realm to travel vast distances has upset the Scholars order. They consider the practice dangerous. 
+		- Centuries ago they lost the bid to ban the use of wards which are created by infusing aetheral into metal - most often brass. This practice is now accepted as it the user is not applying the wards to a living being but an item. Centuraies
+- (CHAMBER OF COMMERCE) Merchant faction
+	- They seek to establish trade deals with the dwarfs and maintain the peasant class - the word for which is the morer word fo slave in the vally of prywyd. 
+- (THE SKY CHAMBER) Folk that 'work' for the houses, often as handmaids, bodyguards, advisers, and spies. 
+	- actually they are an faction that manipulates the houses for a shadow organisation that pretent its a spy agency that sell the spies it raises from a young age as workers to the ancestral houses. 
+- (ZOBIAN TRAITORS) Rebels that seek to over throw the magisters. 
+	- currently unorganised.  

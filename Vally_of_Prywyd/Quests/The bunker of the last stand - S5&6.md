@@ -19,11 +19,7 @@ Due to the bunker being closed for so long the inside are well maintained, but t
 - Anamita and Orna face two of the adventures in the way out of the dungeon. Will meet back at the foyer. 
 - Music is involved in worship in the empire - this was outlawed during the rein of the sun lord 1000 years ago.  
 - 2 fear. 
-- Hope: they run into the rival adventures after taking scholar out of dungeon 
-	Fear: run into them when escorting the scholar out.
-	The fighter will ask why they were attacked before, they do not want to fight again.
-	The barbarian will be gunning for a fight. 
-	They are carrying two injured, and are coming from the direction of the barracks
+- Scroll for Fire Resistance - DCC. 
 ## Key figures
 ### [[Prywrd's Custodians - Keepers & Seekers |Custodians]] 
 **Reward** 4 bags of gold each from the Seekers for rescuing the scholars. A letter that will allow the PC into the heavy guarded [[The Ruins of Aethelguard|Ruins of Aethelguard]], Deep in the mountains to the north. 
@@ -188,22 +184,28 @@ Have monster before they reach the Lower floor. Large icy cavern, lake at its ce
 ### Formal Entry Hall
 **Impulses** Big empty spaces, boss battle. 
 - **Lift shaft** - pitch black, filled with shattered mirrors and skeletons, many demons here. 
-- **The Main hall** - Two large bronze statues adorned in countless wards, their eyes glow as the PC approch.
+- **The Main hall** - Two large Brass statues adorned in countless wards, their eyes glow as the PC approach. Before them is a vacant camp. Their chest bears a ward symbol - their name matches the code in the library. 
 
-- **Parlour** - nice chairs, small book shelves and coffe tables, private rooms some with meeting spaces others with beds.
+- **Parlour** - nice chairs, small book shelves and coffee tables, private rooms some with meeting spaces others with beds.
+	- **Crystal** - "Back home there are rumblings of this Ashen Raven figure... my family is worried about me and my proximity to Magister Rassvet Hel'andis. But she brought me to this lovely bunker... any revolution of the Ashen raven surly wont reach us here. We have been making the most beautiful music together, her fingers move as if her ancestors guide them." 
+	- **Crystal** in a skeleton in a simple but formal robe that describes drink request by the mage lords. The flashing doesn't match the vocal pattern of the voice speaking, decoding the morse code turns it into a warning about an attack on the bunker. 
+			- Notes hidden in a crystal stone show the hidden passages thru the bunker. 
 
-- **Library** - tall bookshelves, books with wards. Leather bound hand written books
-
-- **Vault** - puzzles and treasure. 
+- **Library** - tall bookshelves.
+	- books with many wards. 
+	- Leather bound hand written books. Spell scroll manual.  
+	- dials at the end of the book shelves - used to call books by their code. 
+	- A librarian hiding under a desk, Next to them is
+		- a glass vial of poison
+		- a book full of book codes and the shelves they are located at.
 
 - **Mirror room** Deepest room is full of shattered mirrors, this is where Angus is. He and his college an expert on wards has been controlled by a demon now ruler of the dungeon.
-	- Have the boss monologue about the amount of emotional energy in the space, even after 100 years it hasn't dissipated. 
-	- Other colleges are held prisoner. 
+	- Have the boss monologue about the amount of emotional energy in the space, even after 1000 years it hasn't dissipated. 
+	- The Seekers are held prisoner. Their torment fulling the power that is conneting the space to the Aetheral realm
 	- An item the monster has controls the allies, taking it away or destroying it will free them. 
 		- A sceptre with dark tendrils emanating from it.
-		- 
 	- When the PC arrive have it be a cult ritual, when it is complete the seekers will be under the chain lord influence, his to transform as he pleases. 
 		- Each 6 spotlights have a seeker turn into a demon the one 'summoned' in the cult ritual event. 
-		- Each short rest reduces the size of the ritual clk, from ~~d12~~, **d10**, d8, d6, d4.
+		- Each short rest reduces the size of the ritual clk, from ~~d12~~, ~~d10, d8~~, **d6**, d4.
 			- This clk ticks every time the players roll with fear during the final battle.
 

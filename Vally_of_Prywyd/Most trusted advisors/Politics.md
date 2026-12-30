@@ -1,0 +1,2 @@
+- The court contains all the ancestral houses lead by a speaker.
+- The speaker house has final say and is voted on every 50 years. 
